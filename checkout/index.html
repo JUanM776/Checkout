@@ -65,6 +65,19 @@
         box-shadow: 0 40px 0 0 #6b7280;
       }
     }
+    
+    /* Estilos para las imágenes de productos */
+    .product-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    
+    .product-image-container {
+      background: white;
+      padding: 8px;
+    }
   </style>
 </head>
 <body class="bg-gray-100 overflow-x-hidden">
@@ -83,8 +96,8 @@
         <ul class="flex flex-col gap-3 sm:gap-4 lg:gap-5">
           <!-- Item 1 - Denim T-Shirt -->
           <li class="bg-white rounded-xl lg:rounded-2xl p-3 sm:p-4 lg:p-5 grid grid-cols-[60px_1fr] sm:grid-cols-[70px_1fr] md:grid-cols-[80px_1fr_auto_auto_auto_auto] items-center gap-2 sm:gap-3 md:gap-4 shadow-sm">
-            <picture class="w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] bg-white rounded-full flex items-center justify-center overflow-hidden shadow-md">
-              <img src="/camiseta.jpg" alt="Denim T-Shirt" class="w-full h-full object-cover">
+            <picture class="product-image-container w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] rounded-full flex items-center justify-center overflow-hidden shadow-md">
+              <img src="public/camiseta.jpg" alt="Denim T-Shirt" class="product-image">
             </picture>
             
             <article class="flex flex-col justify-center min-w-0">
@@ -107,8 +120,8 @@
 
           <!-- Item 2 - Denim Pants -->
           <li class="bg-white rounded-xl lg:rounded-2xl p-3 sm:p-4 lg:p-5 grid grid-cols-[60px_1fr] sm:grid-cols-[70px_1fr] md:grid-cols-[80px_1fr_auto_auto_auto_auto] items-center gap-2 sm:gap-3 md:gap-4 shadow-sm">
-            <picture class="w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] bg-white rounded-full flex items-center justify-center overflow-hidden shadow-md">
-              <img src="/jeans.jpg" alt="Denim Pants" class="w-full h-full object-cover">
+            <picture class="product-image-container w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] rounded-full flex items-center justify-center overflow-hidden shadow-md">
+              <img src="public/jeans.jpg" alt="Denim Pants" class="product-image">
             </picture>
             
             <article class="flex flex-col justify-center min-w-0">
@@ -131,8 +144,8 @@
 
           <!-- Item 3 - Sony Smartwatch -->
           <li class="bg-white rounded-xl lg:rounded-2xl p-3 sm:p-4 lg:p-5 grid grid-cols-[60px_1fr] sm:grid-cols-[70px_1fr] md:grid-cols-[80px_1fr_auto_auto_auto_auto] items-center gap-2 sm:gap-3 md:gap-4 shadow-sm">
-            <picture class="w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] bg-white rounded-full flex items-center justify-center overflow-hidden shadow-md">
-              <img src="/Sony.jpg" alt="Sony Smartwatch" class="w-full h-full object-cover">
+            <picture class="product-image-container w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] rounded-full flex items-center justify-center overflow-hidden shadow-md">
+              <img src="public/Sony.jpg" alt="Sony Smartwatch" class="product-image">
             </picture>
             
             <article class="flex flex-col justify-center min-w-0">
@@ -155,8 +168,8 @@
 
           <!-- Item 4 - Cognac Oxford -->
           <li class="bg-white rounded-xl lg:rounded-2xl p-3 sm:p-4 lg:p-5 grid grid-cols-[60px_1fr] sm:grid-cols-[70px_1fr] md:grid-cols-[80px_1fr_auto_auto_auto_auto] items-center gap-2 sm:gap-3 md:gap-4 shadow-sm">
-            <picture class="w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] bg-white rounded-full flex items-center justify-center overflow-hidden shadow-md">
-              <img src="/Zapatos.jpg" alt="Cognac Oxford" class="w-full h-full object-cover">
+            <picture class="product-image-container w-[60px] h-[60px] sm:w-[70px] sm:h-[70px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] rounded-full flex items-center justify-center overflow-hidden shadow-md">
+              <img src="public/Zapatos.jpg" alt="Cognac Oxford" class="product-image">
             </picture>
             
             <article class="flex flex-col justify-center min-w-0">
